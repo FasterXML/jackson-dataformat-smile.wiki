@@ -6,7 +6,7 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadocs for 2.x:
 
-* [[2.0.x | http://FasterXML.github.com/jackson-dataformat-smile/javadoc/2.0.2/]]
+* [[2.0.x | http://FasterXML.github.com/jackson-dataformat-smile/javadoc/2.0.6/]]
 
 ## Download
 
@@ -16,5 +16,5 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Stable version: current stable branch is 2.0
 
-* Latest release: 2.0.2 (14-May-2012)
-* [[Jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-dataformat-smile/2.0.2/jackson-dataformat-smile-2.0.2.jar ]]
+* Latest release: 2.0.6 (05-Sep-2012)
+* [[Jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-dataformat-smile/2.0.6/jackson-dataformat-smile-2.0.6.jar ]]
