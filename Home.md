@@ -6,15 +6,27 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadocs for 2.x:
 
+* [[2.1.x | http://FasterXML.github.com/jackson-dataformat-smile/javadoc/2.1.0/]]
 * [[2.0.x | http://FasterXML.github.com/jackson-dataformat-smile/javadoc/2.0.6/]]
 
 ## Download
 
 ### Snapshots:
 
-* no snapshots yet
+Snapshots can be found from Sonatype Maven Snapshot repository:
 
-### Stable version: current stable branch is 2.0
+    <snapshotRepository>
+      <id>sonatype-nexus-snapshots</id>
+      <name>Sonatype Nexus Snapshots</name>
+      <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+    </snapshotRepository>
 
-* Latest release: 2.0.6 (05-Sep-2012)
-* [[Jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-dataformat-smile/2.0.6/jackson-dataformat-smile-2.0.6.jar ]]
+### Stable version: 2.1
+
+* Latest release: 2.1.0 (08-Oct-2012)
+* [[Jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-smile/2.1.0/jackson-dataformat-smile-2.1.0.jar ]]
+
+### Previous versions
+
+* 2.0.x:
+ * [[2.0.6 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-smile/2.0.6/jackson-dataformat-smile-2.0.6.jar ]] (05-Sep-2012)
