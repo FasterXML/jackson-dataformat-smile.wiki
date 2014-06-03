@@ -8,27 +8,23 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadocs for 2.x:
 
-* [[2.1.x | http://FasterXML.github.com/jackson-dataformat-smile/javadoc/2.1.1/]]
-* [[2.0.x | http://FasterXML.github.com/jackson-dataformat-smile/javadoc/2.0.6/]]
+* [[2.4 | http://FasterXML.github.com/jackson-dataformat-smile/javadoc/2.4.0/]]
+* [[2.2 | http://FasterXML.github.com/jackson-dataformat-smile/javadoc/2.2.0/]]
+* [[2.1 | http://FasterXML.github.com/jackson-dataformat-smile/javadoc/2.1.1/]]
+* [[2.0 | http://FasterXML.github.com/jackson-dataformat-smile/javadoc/2.0.6/]]
 
-## Download
+## Artifacts
 
-### Snapshots
+Most commonly artifacts are accessed using Maven, via Maven 2 repositories.
 
-Snapshots can be found from Sonatype Maven Snapshot repository:
+* Group id: com.fasterxml.jackson.dataformat
+* Artifact id: jackson-dataformat-cbor
 
-    <snapshotRepository>
-      <id>sonatype-nexus-snapshots</id>
-      <name>Sonatype Nexus Snapshots</name>
-      <url>https://oss.sonatype.org/content/repositories/snapshots</url>
-    </snapshotRepository>
+New releases are done using [[Sonatype Maven repository | http://oss.sonatype.org/index.html]], from which they are automatically copied (with an hour of delay) to the [[Central Maven repository | http://repo1.maven.org/]].
 
-### Stable version: 2.1
+Here are quick links to the central Maven repository for manual downloading:
 
-* Latest release: 2.1.1 (11-Nov-2012)
-* [[Jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-smile/2.1.1/jackson-dataformat-smile-2.1.1.jar ]]
-
-### Previous versions
-
-* 2.0.x:
- * [[2.0.6 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-smile/2.0.6/jackson-dataformat-smile-2.0.6.jar ]] (05-Sep-2012)
+* 2.4: [[2.4.0 | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-smile/2.4.0/jackson-dataformat-smile-2.4.0.jar]] (02-Jun-2014)
+* 2.3: [[2.3.3 | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-smile/2.3.3/jackson-dataformat-smile-2.3.3.jar]] (10-Apr-2014)
+* 2.1: [[2.1.1 | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-smile/2.1.1/jackson-dataformat-smile-2.1.1.jar]] (11-Nov-2012)
+* 2.0: [[2.0.6 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-smile/2.0.6/jackson-dataformat-smile-2.0.6.jar ]] (05-Sep-2012)
